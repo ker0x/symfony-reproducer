@@ -1,0 +1,9 @@
+framework:
+  http_client:
+    scoped_clients:
+      example.client:
+        base_uri: 'https://jsonplaceholder.typicode.com'
+        headers:
+          Accept: 'application/json'
+        caching:
+          cache_pool: example_cache_pool
